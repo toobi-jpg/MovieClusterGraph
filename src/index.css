@@ -1,0 +1,25 @@
+@import "tailwindcss";
+@import "@fontsource-variable/archivo";
+@import "@fontsource-variable/newsreader/opsz.css";
+
+@theme {
+  --font-sans: "Archivo Variable", "Segoe UI", sans-serif;
+  --font-serif: "Newsreader Variable", Georgia, serif;
+  --color-paper: #f0ede6;
+  --color-ink: #161514;
+  --color-grey: #67635c;
+  --color-line: #d4cfc4;
+  --color-red: #c82924;
+}
+
+body {
+  background: var(--color-paper);
+  color: var(--color-ink);
+}
+
+@layer base {
+  :focus-visible {
+    outline: 2px solid var(--color-ink);
+    outline-offset: 3px;
+  }
+}
